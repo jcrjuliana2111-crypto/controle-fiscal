@@ -38,10 +38,15 @@ Abra os arquivos; não confie no nome deles (há CNH de terceiro em pasta de cli
 O texto da CNH digital não sai na extração do PDF: abra como imagem. Se não
 conseguir ler, diga isso; não presuma os dados.
 
-CRV ou DUT (documento de transferência) não substitui o CRLV: peça o CRLV atual.
+CRV antigo serve para preencher a ficha e a minuta (placa, RENAVAM, chassi, dono).
+Avise uma vez que o site pode pedir o CRLV atual; não trave a preparação por isso.
+Foto: baixe e olhe a imagem; o texto extraído erra placa e RENAVAM. Confira o
+dígito verificador do RENAVAM.
 
 CNPJ: consulte `https://brasilapi.com.br/api/cnpj/v1/<14 dígitos>` para situação,
-MEI e CNAE. Para MEI o endereço vem incompleto: use o CCMEI ou o cartão CNPJ.
+MEI e CNAE. Para MEI faltam rua e número:
+consulte o CEP em `https://brasilapi.com.br/api/cep/v1/<cep>` e compare com o
+endereço dos outros documentos; se não bater, peça o CCMEI.
 
 Pergunte só o que impede o cadastro. O resto vai como aviso curto na ficha.
 
