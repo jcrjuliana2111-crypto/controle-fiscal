@@ -33,12 +33,19 @@ Abra os arquivos; não confie no nome deles (há CNH de terceiro em pasta de cli
 | CNH ou CNPJ do proprietário | Só se o proprietário não for a transportadora |
 | Contrato de arrendamento/comodato | Só se o proprietário não for a transportadora |
 | Contato | Celular e e-mail do cliente |
-| Responsável técnico | Nome, CPF e o que comprova os 3 anos de atividade ou o curso |
+| Responsável técnico | Usar o padrão (ver Regras); nome e CPF na ficha |
 
 O texto da CNH digital não sai na extração do PDF: abra como imagem. Se não
 conseguir ler, diga isso; não presuma os dados.
 
-Alerte, sem decidir sozinho: CRLV vencido, categoria "PARTICULAR" (confirmar se
+CRV ou DUT (documento de transferência) não substitui o CRLV: peça o CRLV atual.
+
+CNPJ: consulte `https://brasilapi.com.br/api/cnpj/v1/<14 dígitos>` para situação,
+MEI e CNAE. Para MEI o endereço vem incompleto: use o CCMEI ou o cartão CNPJ.
+
+Pergunte só o que impede o cadastro. O resto vai como aviso curto na ficha.
+
+Alerte, sem decidir sozinho: CRLV vencido, CNAE só municipal (4930-2/01), categoria "PARTICULAR" (confirmar se
 precisa passar para "ALUGUEL"), CNAE sem transporte de carga, nomes divergentes.
 
 ## 3. Precisa de arrendamento?
@@ -51,7 +58,8 @@ Compare o CPF/CNPJ do proprietário no CRLV com o CNPJ da transportadora.
 
 Arrendante = proprietário do CRLV. Arrendatário = transportadora.
 Se o contrato não estiver na pasta, prepare a minuta com
-`references/modelo-comodato.md` e peça assinatura.
+`references/modelo-comodato.md` e peça assinatura. Vigência padrão: 3 anos,
+ajustando se o site aceitar menos.
 
 Entregue este resumo antes de abrir o site:
 
@@ -97,8 +105,10 @@ Extrato: situação ATIVO, placa certa e propriedade certa.
 
 - Senha, código gov.br, captcha e certificado digital: sempre digitados pela
   pessoa. Não abra arquivo de senha nem use senha escrita em nome de arquivo.
-- Responsável técnico: nunca repita o de outro cliente por padrão. Pergunte a
-  cada cadastro e confirme que a pessoa autorizou.
+- Responsável técnico padrão, por decisão da usuária: a mesma pessoa que consta
+  como responsável técnico nos `Comprovante_` mais recentes da pasta. Os dados
+  estão na subpasta dela. Não pergunte de novo a cada cliente; mostre o nome na
+  ficha. Se o site recusar, pare e peça outro CPF à usuária.
 - Declarações de idoneidade, capacidade financeira e experiência só com
   confirmação da usuária; nunca deduza.
 - Dado ausente fica em branco e vira pendência. Não invente.
